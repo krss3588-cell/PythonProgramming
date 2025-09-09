@@ -1,0 +1,2 @@
+“Error objects are thrown when runtime Error occur.
+The Error object can also be used as a base object for user-defined exceptions.”
